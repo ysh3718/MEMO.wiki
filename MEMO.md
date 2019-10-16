@@ -18,3 +18,4 @@ MY SQL, TOMCAT 8.5, JSP, JAVA, HTML, JavaScript
 * 메모장 MENU 개발
 * 메모장 VIEW 개발
 # AAR
+![KakaoTalk_20191016_235521168](https://user-images.githubusercontent.com/49258494/66935116-8209d380-f076-11e9-8c8d-80647474e095.jpg)
