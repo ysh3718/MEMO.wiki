@@ -18,4 +18,3 @@ MY SQL, TOMCAT 8.5, JSP, JAVA, HTML, JavaScript
 * 메모장 MENU 개발
 * 메모장 VIEW 개발
 # AAR
-![1](./img/1.jpg)
